@@ -1,0 +1,14 @@
+// Copy this file to config.h and fill in your campus Wi-Fi & RainDrop server credentials.
+#pragma once
+
+#define WIFI_SSID "YOUR_CAMPUS_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_CAMPUS_WIFI_PASSWORD"
+
+// Example: "http://192.168.1.50:8000/api/sensors/ingest" or "https://raindrop-api.onrender.com/api/sensors/ingest"
+#define RAINDROP_API_URL "http://192.168.1.50:8000/api/sensors/ingest"
+#define RAINDROP_IOT_API_KEY "raindrop-esp32-dev-key-2026"
+#define DEVICE_ID "ESP32-SCI-ROOF-01"
+
+// Tank physical calibration
+#define TANK_HEIGHT_CM 250.0f
+#define POST_INTERVAL_MS 10000
